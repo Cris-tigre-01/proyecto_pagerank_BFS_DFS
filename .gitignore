@@ -1,0 +1,20 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Herramientas de desarrollo
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Archivos temporales y del sistema
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
