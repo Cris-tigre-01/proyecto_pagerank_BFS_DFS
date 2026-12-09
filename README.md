@@ -121,7 +121,23 @@ Se realizaron pruebas con:
 
 Todas las pruebas ejecutadas finalizaron correctamente.
 
-## 10. Autoría
+## 10. Requisitos y consideraciones
+
+- Python 3.
+- Matplotlib para generar las gráficas.
+- Git para gestionar el repositorio.
+
+El archivo `generador_grafos.py` proporciona la función utilizada por `experimentos.py` para crear los grafos de prueba. No es necesario ejecutarlo directamente.
+
+Las mediciones de memoria se realizan mediante `tracemalloc` y representan el pico de memoria asignada y registrada por Python durante la ejecución, no el consumo total de RAM del sistema.
+
+## 11. Repositorio
+
+Código fuente del proyecto:
+
+https://github.com/Cris-tigre-01/proyecto_pagerank_BFS_DFS
+
+## 12. Autoría
 
 Proyecto académico individual.
 
